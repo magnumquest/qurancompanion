@@ -1,16 +1,26 @@
 # Quran Companion
 
-An Android app for reading, listening to and memorising the Quran, with translations, tafsirs, hadith, du'as, prayer times and qibla.
+Read, listen to and memorise the Quran on your Android phone, with translations, tafsirs, hadith, du'as, prayer times and qibla in one place.
+
+## What you can do
+
+- **Read** the Quran in Indo-Pak and Madina page layouts, with tajweed colours
+- **Listen** to well-known reciters, with each word highlighted as it is recited
+- **Understand** with English and Urdu translations and tafsirs
+- **Search** by verse, by words you remember, or by meaning
+- **Memorise** with the Hifz section and keep track of your progress
+- **Explore** eight hadith collections, du'as and daily azkar
+- **Pray** with prayer times, adhan alarms and a qibla compass
 
 ## Install
 
-1. On your phone, open [the latest release](https://github.com/magnumquest/qurancompanion/releases/latest) and download the `.apk` file.
-2. Open it and allow the installation when Android asks.
+1. On your phone, open the [latest release](https://github.com/magnumquest/qurancompanion/releases/latest) and tap the file ending in `.apk`.
+2. Open the downloaded file. If Android asks, allow installing from your browser.
 
-It needs Android 8 or newer on a 64-bit ARM phone.
+You need a phone with Android 8 or newer. Most phones from recent years will work.
 
-## Downloads and updates
+## Extras and updates
 
-The app is small. Larger parts, such as hadith, tafsirs and search by meaning, are downloaded from inside the app when you want them, from the `packs` release here. There is no need to download those by hand.
+The app stays small. When you open something that needs more, such as hadith, tafsirs or search by meaning, the app offers to download it for you. Once downloaded, it works without internet.
 
-The app looks here for new versions and offers them to you.
+The app also tells you when a new version is ready.
